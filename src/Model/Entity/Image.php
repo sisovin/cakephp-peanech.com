@@ -1,0 +1,41 @@
+<?php
+declare(strict_types=1);
+
+namespace App\Model\Entity;
+
+use Cake\ORM\Entity;
+
+/**
+ * Image Entity
+ *
+ * @property int $id
+ * @property int $property_id
+ * @property string $filename
+ * @property string $path
+ * @property string|null $alt_text
+ * @property \Cake\I18n\DateTime $created
+ * @property \Cake\I18n\DateTime|null $updated
+ *
+ * @property \App\Model\Entity\Property $property
+ */
+class Image extends Entity
+{
+    /**
+     * Fields that can be mass assigned using newEntity() or patchEntity().
+     *
+     * Note that when '*' is set to true, this allows all unspecified fields to
+     * be mass assigned. For security purposes, it is advised to set '*' to false
+     * (or remove it), and explicitly make individual fields accessible as needed.
+     *
+     * @var array<string, bool>
+     */
+    protected array $_accessible = [
+        'property_id' => true,
+        'filename' => true,
+        'path' => true,
+        'alt_text' => true,
+        'created' => true,
+        'updated' => true,
+        'property' => true,
+    ];
+}
