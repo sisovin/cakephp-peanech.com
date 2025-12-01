@@ -32,6 +32,7 @@
             color: var(--dark);
             background-color: var(--light);
             line-height: 1.6;
+            overflow-x: hidden;
         }
 
         .container {
@@ -167,7 +168,8 @@
 
         /* Hero Search Section */
         .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://placehold.co/1600x600/2563eb/ffffff?text=Phnom+Penh+Skyline') no-repeat center center/cover;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://placehold.co/1600x600/1e3a8a/ffffff?text=Phnom+Penh+Skyline') no-repeat center center/cover;
+            background-color: #1e3a8a;
             color: white;
             padding: 4rem 0;
             text-align: center;
@@ -177,6 +179,8 @@
             font-size: 2.5rem;
             font-weight: 700;
             margin-bottom: 1rem;
+            color: rgba(255, 255, 255, 0.3);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
         }
 
         .hero p {
@@ -185,6 +189,7 @@
             max-width: 700px;
             margin-left: auto;
             margin-right: auto;
+            color: white;
         }
 
         .search-container {
@@ -662,9 +667,13 @@
 
         /* Footer */
         footer {
-            background-color: var(--dark);
+            background-color: #2d3748;
             color: white;
-            padding: 4rem 0 2rem;
+            padding: 4rem 0 0;
+        }
+
+        footer .container {
+            padding-bottom: 0;
         }
 
         .footer-grid {
@@ -736,7 +745,8 @@
 
         .footer-bottom {
             text-align: center;
-            padding-top: 2rem;
+            padding: 2rem 1.5rem;
+            margin-top: 3rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
             color: #94a3b8;
             font-size: 0.875rem;
@@ -1473,7 +1483,9 @@
                 </div>
             </div>
 
-            <div class="footer-bottom">
+        </div>
+        <div class="footer-bottom" style="background-color: #1a202c;">
+            <div class="container">
                 <p>&copy; 2023 Peanech.com. All rights reserved. Cambodia's #1 Property Portal.</p>
             </div>
         </div>
